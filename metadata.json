@@ -1,0 +1,5 @@
+{
+  "name": "DevToolbox",
+  "description": "A comprehensive suite of developer utilities including JSON tools, diff viewer, and code formatters.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151619;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2e32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d3e42;
+}
+
+/* Diff viewer custom styles */
+.custom-diff-viewer table {
+  font-family: var(--font-mono) !important;
+  font-size: 13px !important;
+}
+
+.custom-diff-viewer .diff-gutter {
+  min-width: 50px !important;
+}
+
+.custom-diff-viewer .diff-code-copy {
+  display: none !important;
+}
